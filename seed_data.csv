@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,age,gender,department_id,department_name,job_role,education_level,salary,years_at_company,monthly_hours,satisfaction_level,attrition
+1001,Aarav,Singh,37,Male,6,Marketing,Marketing Specialist,Bachelors,52159,9,254,0.66,No
+1002,Vivaan,Gupta,36,Male,1,Sales,Sales Executive,Bachelors,49184,10,193,0.42,No
+1003,Suresh,Reddy,39,Male,1,Sales,Sales Executive,Bachelors,54973,3,151,0.53,No
+1004,Priya,Kumar,51,Male,3,Human Resources,HR Manager,PhD,45075,2,220,0.71,No
+1005,Vivaan,Kumar,36,Female,5,Finance,Accountant,High School,61457,13,188,0.46,No
+1006,Rohit,Reddy,35,Female,3,Human Resources,HR Executive,High School,39859,0,233,0.43,Yes
+1007,Rahul,Gupta,42,Male,3,Human Resources,HR Manager,Bachelors,49137,12,191,0.45,No
+1008,Karan,Gupta,53,Female,5,Finance,Finance Manager,PhD,64480,0,235,0.67,Yes
+1009,Aditya,Das,45,Male,5,Finance,Financial Analyst,Bachelors,57497,0,146,0.9,Yes
+1010,Suresh,Roy,26,Female,2,Research & Development,R&D Manager,PhD,89130,5,172,0.98,No
+1011,Rahul,Singh,43,Male,1,Sales,Sales Executive,Masters,50921,5,232,0.91,No
+1012,Aditi,Sharma,41,Male,5,Finance,Accountant,Bachelors,53266,0,239,0.94,No
+1013,Riya,Kumar,29,Female,5,Finance,Financial Analyst,Masters,58885,1,212,0.96,Yes
+1014,Rahul,Patel,30,Female,4,IT,Software Engineer,Bachelors,57542,13,194,0.97,No
+1015,Ananya,Singh,47,Female,6,Marketing,SEO Analyst,PhD,78778,5,171,0.42,Yes
+1016,Sana,Roy,36,Male,5,Finance,Finance Manager,High School,57316,0,148,0.93,No
+1017,Priya,Khan,35,Male,1,Sales,Sales Executive,PhD,52964,5,192,0.39,Yes
+1018,Suresh,Das,51,Male,4,IT,System Admin,High School,45163,10,242,0.9,No
+1019,Sunita,Patel,49,Male,2,Research & Development,R&D Manager,Masters,71120,13,149,0.58,No
+1020,Vihaan,Mehta,22,Male,5,Finance,Accountant,Bachelors,46788,6,167,0.9,No
+1021,Aarav,Das,38,Female,2,Research & Development,Lab Technician,Masters,69551,15,240,0.67,No
+1022,Neha,Gupta,25,Male,2,Research & Development,Research Scientist,Masters,55063,8,204,0.94,No
+1023,Isha,Sharma,26,Male,1,Sales,Sales Executive,PhD,48828,13,171,0.68,Yes
+1024,Aditya,Roy,55,Female,1,Sales,Sales Manager,Masters,44282,10,170,0.45,Yes
+1025,Sunita,Reddy,26,Male,6,Marketing,Content Strategist,PhD,68954,7,152,0.3,Yes
+1026,Rohit,Sharma,37,Female,3,Human Resources,HR Executive,Masters,40795,12,230,0.48,No
+1027,Aarav,Mehta,41,Male,6,Marketing,SEO Analyst,Bachelors,40264,13,235,0.66,No
+1028,Karan,Gupta,38,Female,5,Finance,Accountant,Masters,83815,13,151,0.73,No
+1029,Karan,Patel,38,Male,1,Sales,Sales Executive,PhD,63336,5,141,0.33,No
+1030,Rahul,Kumar,45,Male,6,Marketing,Marketing Specialist,PhD,51536,2,255,0.95,No
+1031,Ananya,Gupta,28,Female,1,Sales,Sales Manager,PhD,77520,11,258,0.95,No
+1032,Aarav,Patel,43,Female,2,Research & Development,Lab Technician,Bachelors,52804,11,153,0.54,Yes
+1033,Ananya,Khan,44,Female,4,IT,Software Engineer,Bachelors,56025,9,191,0.5,No
+1034,Aditi,Das,43,Male,3,Human Resources,Recruiter,High School,45356,1,214,0.97,Yes
+1035,Rohit,Reddy,49,Male,1,Sales,Sales Manager,PhD,75023,0,145,0.78,Yes
+1036,Ananya,Reddy,49,Male,5,Finance,Finance Manager,Masters,73250,9,155,0.79,No
+1037,Suresh,Reddy,47,Female,3,Human Resources,HR Manager,Bachelors,34773,9,188,0.76,No
+1038,Neha,Das,22,Female,5,Finance,Finance Manager,Masters,57789,11,217,0.74,No
+1039,Ananya,Mehta,52,Male,4,IT,IT Support,High School,52394,9,219,0.5,No
+1040,Neha,Gupta,34,Male,2,Research & Development,R&D Manager,High School,40972,15,218,0.89,Yes
+1041,Aditya,Gupta,46,Female,4,IT,IT Support,PhD,79496,9,140,0.92,No
+1042,Sana,Patel,55,Female,1,Sales,Sales Manager,High School,40839,14,155,0.59,No
+1043,Rahul,Roy,42,Female,6,Marketing,SEO Analyst,PhD,76342,7,254,0.37,No
+1044,Sana,Singh,55,Female,4,IT,System Admin,Bachelors,57885,0,176,0.43,Yes
+1045,Sai,Patel,36,Female,5,Finance,Accountant,Bachelors,63640,0,192,0.5,No
+1046,Suresh,Das,23,Female,1,Sales,Sales Executive,PhD,44998,3,236,0.54,No
+1047,Rahul,Roy,36,Female,4,IT,IT Support,Bachelors,57825,6,189,0.5,No
+1048,Isha,Khan,30,Male,4,IT,IT Support,PhD,97031,9,150,0.73,No
+1049,Vihaan,Singh,46,Female,4,IT,Software Engineer,Bachelors,64369,3,252,0.53,No
+1050,Vivaan,Khan,23,Male,4,IT,System Admin,Masters,67286,0,223,0.28,Yes
+1051,Aarav,Roy,31,Male,2,Research & Development,Research Scientist,Bachelors,59627,0,167,0.6,Yes
+1052,Manish,Roy,29,Male,3,Human Resources,HR Executive,Masters,39437,0,179,0.68,No
+1053,Ananya,Sharma,37,Male,4,IT,System Admin,Masters,94332,8,155,0.85,No
+1054,Rahul,Das,45,Male,1,Sales,Sales Manager,Masters,38764,4,202,0.33,No
+1055,Sai,Das,33,Female,6,Marketing,Content Strategist,PhD,63440,12,215,0.45,No
+1056,Sunita,Gupta,51,Female,1,Sales,Sales Manager,Masters,39226,13,163,0.62,No
+1057,Priya,Roy,39,Male,3,Human Resources,Recruiter,Bachelors,32351,10,202,0.67,No
+1058,Riya,Khan,23,Male,4,IT,IT Support,Masters,67172,10,179,0.75,No
+1059,Rohit,Das,43,Female,5,Finance,Finance Manager,PhD,70073,1,155,0.79,No
+1060,Isha,Gupta,35,Female,6,Marketing,SEO Analyst,Masters,62231,15,207,0.7,No
+1061,Sana,Reddy,33,Female,2,Research & Development,Lab Technician,High School,60628,0,145,0.98,No
+1062,Riya,Sharma,22,Female,6,Marketing,Marketing Specialist,PhD,63929,3,146,0.44,No
+1063,Naveen,Khan,26,Male,1,Sales,Sales Executive,Bachelors,35580,7,178,0.31,Yes
+1064,Manish,Roy,36,Female,5,Finance,Financial Analyst,PhD,97923,2,215,0.99,No
+1065,Manish,Sharma,35,Male,5,Finance,Accountant,Masters,74646,0,162,0.66,Yes
+1066,Manish,Khan,40,Male,4,IT,System Admin,Bachelors,58371,2,250,0.59,No
+1067,Aditya,Gupta,49,Male,3,Human Resources,HR Manager,Bachelors,45166,14,245,0.36,Yes
+1068,Aditya,Singh,50,Male,3,Human Resources,HR Manager,PhD,64542,10,260,0.45,No
+1069,Manish,Kumar,49,Female,4,IT,Software Engineer,Masters,58717,1,226,0.88,No
+1070,Aditya,Kumar,33,Female,1,Sales,Sales Manager,PhD,75580,0,214,0.58,No
+1071,Rohit,Das,43,Female,1,Sales,Sales Manager,High School,47327,3,228,0.62,No
+1072,Vihaan,Khan,27,Female,4,IT,IT Support,Masters,71565,15,191,0.9,No
+1073,Suresh,Kumar,34,Female,1,Sales,Sales Manager,PhD,65813,11,166,0.45,Yes
+1074,Riya,Sharma,23,Male,3,Human Resources,Recruiter,Bachelors,37485,0,192,0.32,No
+1075,Arjun,Patel,53,Female,1,Sales,Sales Manager,Masters,50366,6,200,0.43,No
+1076,Manish,Mehta,30,Male,4,IT,Software Engineer,Masters,90979,13,183,0.95,No
+1077,Neha,Roy,53,Male,1,Sales,Sales Manager,PhD,62896,3,210,0.82,No
+1078,Sana,Roy,46,Male,3,Human Resources,HR Executive,PhD,43953,11,230,0.94,No
+1079,Sai,Khan,24,Male,6,Marketing,SEO Analyst,Masters,66619,13,196,0.32,No
+1080,Suresh,Patel,26,Female,1,Sales,Sales Executive,Masters,48150,10,223,0.31,Yes
+1081,Naveen,Reddy,53,Male,6,Marketing,SEO Analyst,High School,35564,10,176,1.0,No
+1082,Arjun,Khan,32,Female,4,IT,Software Engineer,High School,44690,12,177,0.52,No
+1083,Suresh,Roy,33,Male,2,Research & Development,R&D Manager,Bachelors,46605,13,219,0.76,No
+1084,Sana,Khan,38,Female,5,Finance,Accountant,Masters,74886,14,199,0.93,No
+1085,Sunita,Reddy,41,Female,2,Research & Development,Research Scientist,Masters,70890,2,189,0.89,Yes
+1086,Rohit,Roy,40,Female,4,IT,IT Support,High School,74885,9,175,0.26,No
+1087,Manish,Khan,40,Male,6,Marketing,Marketing Specialist,Masters,46942,0,172,0.76,No
+1088,Sai,Sharma,24,Female,6,Marketing,SEO Analyst,PhD,48217,3,156,0.32,Yes
+1089,Isha,Gupta,30,Female,6,Marketing,Content Strategist,Masters,65433,1,245,0.96,No
+1090,Karan,Sharma,51,Male,3,Human Resources,HR Manager,Bachelors,47594,1,226,0.79,No
+1091,Vivaan,Das,22,Female,5,Finance,Financial Analyst,High School,50210,9,226,0.45,No
+1092,Arjun,Gupta,52,Male,6,Marketing,Content Strategist,Masters,67997,1,148,0.73,No
+1093,Suresh,Sharma,30,Male,6,Marketing,Content Strategist,High School,37142,6,152,0.43,Yes
+1094,Rohit,Mehta,48,Male,4,IT,System Admin,PhD,100208,12,218,0.56,No
+1095,Ananya,Khan,50,Male,1,Sales,Sales Manager,Masters,41261,10,209,0.93,No
+1096,Priya,Gupta,29,Female,1,Sales,Sales Manager,High School,43115,9,216,0.98,Yes
+1097,Sai,Roy,35,Male,3,Human Resources,HR Executive,Bachelors,43769,12,169,0.5,No
+1098,Priya,Patel,30,Female,5,Finance,Accountant,Bachelors,45029,13,156,0.26,No
+1099,Karan,Kumar,33,Female,2,Research & Development,R&D Manager,High School,43364,4,154,0.81,No
+1100,Aditya,Sharma,50,Male,3,Human Resources,HR Manager,High School,42283,14,224,0.64,No

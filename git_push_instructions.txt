@@ -1,0 +1,15 @@
+Git & GitHub instructions to publish this project
+
+1) Initialize local repo (in the project folder):
+   git init
+   git add .
+   git commit -m "Initial commit - Employee Attrition Analysis project"
+
+2) Create a GitHub repository (via GitHub UI) named `employee-attrition-analysis`.
+
+3) Link remote and push:
+   git remote add origin https://github.com/<your-username>/employee-attrition-analysis.git
+   git branch -M main
+   git push -u origin main
+
+4) Add a nice README image (screenshot of visualizations) and LICENSE (MIT included).
